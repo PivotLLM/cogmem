@@ -1,3 +1,7 @@
+# Moved
+
+This repo has moved into https://github.com/BisonNine/agent
+
 # cogmem — cognitive memory for LLM agents
 
 Durable, typed memory for an AI assistant: facts, preferences, rules, its own
